@@ -49,7 +49,7 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 - Identified Clothing as the leading category by revenue and Young Adult customers as the largest revenue-contributing age segment.
 
 ### 3. [Data Analyst Job Market Analysis](https://github.com/vivekkumar-da/SQL_Project_DA)
-**SQL · **
+**SQL**
 
 - Analysed Data Analyst job postings to explore high-paying roles, remote opportunities, salary trends, and skill demand.
 - Used joins, CTEs, aggregations, filtering, and sorting to answer job-market questions.
