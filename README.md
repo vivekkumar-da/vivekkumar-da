@@ -70,6 +70,15 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 
 ---
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vivekkumar-da&show_icons=true&hide_border=true&rank_icon=github" alt="Vivek's GitHub statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekkumar-da&layout=compact&hide_border=true" alt="Most used programming languages" height="165" />
+</p>
+
+---
+
 ## 🏅 Certification
 
 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**  
