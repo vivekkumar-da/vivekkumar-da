@@ -84,6 +84,13 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**  
 [View Microsoft credential](https://learn.microsoft.com/api/credentials/share/en-us/VivekKumar-3931/476C350300088D29?sharingId=363836A27796E745)
 
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/VivekKumar-3931/476C350300088D29?sharingId=363836A27796E745">
+    <img src="https://vivekda-portfolio.lovable.app/__l5e/assets-v1/f11199d9-ee48-4aa1-b14a-3a9b9a23c931/microsoft-pl300-preview.jpg" alt="Microsoft Certified: Power BI Data Analyst Associate certificate for Vivek Kumar" width="800" />
+  </a>
+</p>
+
+
 ---
 
 ## 📚 What I'm Focused On
