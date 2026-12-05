@@ -106,6 +106,7 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 ## 📫 Connect With Me
 
 - **LinkedIn:** [Vivek Kumar](https://www.linkedin.com/in/vivek-kumar-da)
+- **Email:** [vivekanalyst11@gmail.com](mailto:vivekanalyst11@gmail.com)
 - **Portfolio:** [Data Analyst Portfolio](https://vivekda-portfolio.lovable.app)
 - **GitHub:** [@vivekkumar-da](https://github.com/vivekkumar-da)
 
