@@ -11,7 +11,8 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 - 🤝 Interested in entry-level Data Analyst opportunities and practical analytics projects
 
 **Portfolio:** [vivekda-portfolio.lovable.app](https://vivekda-portfolio.lovable.app)  
-**LinkedIn:** [linkedin.com/in/vivek-kumar-da](https://www.linkedin.com/in/vivek-kumar-da)
+**LinkedIn:** [linkedin.com/in/vivek-kumar-da](https://www.linkedin.com/in/vivek-kumar-da)  
+**Email:** [vivekanalyst11@gmail.com](mailto:vivekanalyst11@gmail.com)
 
 ---
 
