@@ -6,7 +6,7 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 
 - 🎓 B.Tech in Computer Science and Engineering
 - 📊 Microsoft Certified: Power BI Data Analyst Associate (PL-300)
-- 🧰 Working with SQL, Python, PostgreSQL, Excel, and Power BI
+- 🧰 Working with SQL, Python, Excel, and Power BI
 - 📈 Practising statistical analysis and time-series forecasting with Python
 - 🤝 Interested in entry-level Data Analyst opportunities and practical analytics projects
 
@@ -19,7 +19,7 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 
 | Area | Tools and Concepts |
 |---|---|
-| **Querying & Databases** | SQL, PostgreSQL, Joins, CTEs, Subqueries, Aggregations, Window Functions |
+| **Querying & Databases** | SQL, Joins, CTEs, Subqueries, Aggregations, Window Functions |
 | **Python & Data Analysis** | Python, Pandas, NumPy, Data Cleaning, Data Preprocessing, Exploratory Data Analysis |
 | **Visualization** | Power BI, DAX, Power Query, Data Modeling, Dashboards, Matplotlib, Seaborn |
 | **Excel & Reporting** | Pivot Tables, Pivot Charts, XLOOKUP, Conditional Formatting, Power Query |
@@ -40,7 +40,7 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 - Evaluated an educational 12-month forecast for January–December 1961. This is a historical learning project, not a current airline demand forecast.
 
 ### 2. [Customer Shopping Behavior Analysis](https://github.com/vivekkumar-da/Customer_Behavior_Analysis)
-**Python · PostgreSQL · Power BI · DAX**
+**Python · SQL · Power BI · DAX**
 
 - Analysed a retail dataset containing **3,900 customer shopping records**.
 - Cleaned and explored data with Python, answered business questions using SQL, and built an interactive Power BI dashboard.
@@ -48,7 +48,7 @@ I am an entry-level Data Analyst focused on turning raw data into useful busines
 - Identified Clothing as the leading category by revenue and Young Adult customers as the largest revenue-contributing age segment.
 
 ### 3. [Data Analyst Job Market Analysis](https://github.com/vivekkumar-da/SQL_Project_DA)
-**SQL · PostgreSQL**
+**SQL · **
 
 - Analysed Data Analyst job postings to explore high-paying roles, remote opportunities, salary trends, and skill demand.
 - Used joins, CTEs, aggregations, filtering, and sorting to answer job-market questions.
